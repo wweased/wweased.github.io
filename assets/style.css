@@ -8,3 +8,29 @@
 
 /* Original interface artwork for project showcases */
 .feature-card{min-height:235px}.feature-card .card-art{width:61%;height:88%;right:-18%;bottom:-10%;transform:rotate(-8deg);opacity:1;filter:drop-shadow(0 14px 26px #0008)}.feature-preview{width:100%;height:100%;object-fit:contain}.feature-card .card-info{max-width:70%}.feature-card p{max-width:195px}.feature-card:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#111721 5%,#111721e8 42%,transparent 100%);z-index:1;pointer-events:none}.catalog-preview{width:100%;height:100%;object-fit:cover;display:block}.visual:has(.catalog-preview){background:#101724}.visual:has(.catalog-preview):before{display:none}.visualnote{font-size:11px;letter-spacing:.03em}@media(max-width:800px){.feature-card .card-art{right:-13%;width:65%}.feature-card .card-info{max-width:72%}}
+
+/* Gore Ot Uma — screenshots retain the actual game aspect ratio. */
+.feature-card.gore-card{background:#121b26;}
+.feature-card.gore-card .card-art{inset:0;width:100%;height:100%;transform:none;filter:none;opacity:.86}
+.feature-card.gore-card .feature-preview{object-fit:cover;object-position:72% center}
+.feature-card.gore-card:before{background:linear-gradient(90deg,#0d131ceb 0%,#101722d9 42%,#10172225 100%)}
+.feature-card.gore-card .card-info{max-width:84%}
+.game-cover,.game-cover-hero{height:auto;aspect-ratio:16/9;background:#080b10}
+.game-cover:before{display:none}
+.game-cover .catalog-preview{object-fit:contain}
+.shot-button{display:block;width:100%;padding:0;border:0;background:#0b0e14;cursor:zoom-in;overflow:hidden;text-align:left;border-radius:10px}
+.shot-button:focus-visible{outline:2px solid #b7d7f5;outline-offset:4px}
+.shot-button .screenshot{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+.game-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:24px 0;margin:32px 0}
+.game-metrics>div{padding:10px 0}
+.game-metrics strong{font-size:clamp(34px,4vw,48px);font-weight:600;line-height:1;letter-spacing:-.05em;display:block;color:#e3edf8}
+.game-metrics span{display:block;color:var(--muted);font-size:13px;margin-top:8px}
+.game-gallery-section{padding:40px 0 30px;border-top:1px solid var(--rule)}
+.game-gallery-section #gallery{margin:20px 0;gap:24px}
+.game-shot{margin:0;min-width:0}
+.game-shot figcaption{padding:10px 2px;color:var(--muted)}
+.game-gallery-section .featured-head .mono{color:var(--muted);text-align:right}
+@media(max-width:800px){.game-cover,.game-cover-hero{height:auto;min-height:0}.game-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.game-gallery-section .featured-head{align-items:flex-start;gap:16px}.game-gallery-section .featured-head .mono{max-width:100px}.feature-card.gore-card .card-art{width:100%;right:0}.game-gallery-section #gallery{gap:20px}}
+
+.case-visual .visual.game-cover-hero{width:100%;max-width:100%;height:auto;min-width:0;aspect-ratio:16/9}
+\n.footer{color:var(--ink)}\n
